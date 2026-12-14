@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  color: #182c45;
+  background: #eef2f7;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 0.75rem;
+}
+
+h1 { margin-top: 0; }
+
+button {
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: #21467e;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
